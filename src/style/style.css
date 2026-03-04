@@ -1,0 +1,101 @@
+body {
+  font-family: Arial;
+  background-color: #f4f6f9;
+  margin: 0;
+}
+
+.container {
+  width: 400px;
+  margin: 80px auto;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 0 10px #ccc;
+  border-radius: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+/* Background */
+.auth-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+/* Card */
+.auth-card {
+  background: #ffffff;
+  padding: 40px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Title */
+.auth-card h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input */
+.auth-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.auth-card input:focus {
+  border-color: #4e73df;
+}
+
+/* Button */
+.auth-card button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background: #4e73df;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-card button:hover {
+  background: #2e59d9;
+}
+
+/* Link */
+.auth-card span {
+  color: #4e73df;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.auth-card span:hover {
+  text-decoration: underline;
+}
+
+.auth-card p {
+  margin-top: 15px;
+  font-size: 14px;
+}
